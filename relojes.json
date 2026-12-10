@@ -1,0 +1,50 @@
+{
+ "sony-78F505FFFE448D80": {
+  "label": "FX3A (Primera base)",
+  "offset": 3949,
+  "when": "2026-11-24",
+  "source": "auto",
+  "history": [
+   {
+    "day": "2026-11-24",
+    "offset": 3949
+   }
+  ]
+ },
+ "sony-5026EFFFFEBA89D1": {
+  "label": "FX30 (Juego)",
+  "offset": -735,
+  "when": "2026-12-02",
+  "source": "auto",
+  "history": [
+   {
+    "day": "2026-11-25",
+    "offset": -727
+   },
+   {
+    "day": "2026-12-01",
+    "offset": -733
+   },
+   {
+    "day": "2026-12-02",
+    "offset": -735
+   }
+  ]
+ },
+ "sony-9C50D1FFFEAD77D8": {
+  "label": "FX3 (12)",
+  "offset": 3611,
+  "when": "2026-12-07",
+  "source": "auto",
+  "history": [
+   {
+    "day": "2026-11-27",
+    "offset": 3615
+   },
+   {
+    "day": "2026-12-07",
+    "offset": 3611
+   }
+  ]
+ }
+}
