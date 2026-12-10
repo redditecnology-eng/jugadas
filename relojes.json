@@ -1,6 +1,6 @@
 {
  "sony-78F505FFFE448D80": {
-  "label": "FX3A (Primera base)",
+  "label": "FX3A",
   "offset": 3949,
   "when": "2026-11-24",
   "source": "auto",
@@ -12,7 +12,7 @@
   ]
  },
  "sony-5026EFFFFEBA89D1": {
-  "label": "FX30 (Juego)",
+  "label": "FX30",
   "offset": -735,
   "when": "2026-12-02",
   "source": "auto",
@@ -32,7 +32,7 @@
   ]
  },
  "sony-9C50D1FFFEAD77D8": {
-  "label": "FX3 (12)",
+  "label": "FX3",
   "offset": 3611,
   "when": "2026-12-07",
   "source": "auto",
