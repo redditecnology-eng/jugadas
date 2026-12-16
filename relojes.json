@@ -13,8 +13,8 @@
  },
  "sony-5026EFFFFEBA89D1": {
   "label": "FX30",
-  "offset": -735,
-  "when": "2026-12-02",
+  "offset": -746,
+  "when": "2026-12-15",
   "source": "auto",
   "history": [
    {
@@ -28,6 +28,10 @@
    {
     "day": "2026-12-02",
     "offset": -735
+   },
+   {
+    "day": "2026-12-15",
+    "offset": -746
    }
   ]
  },
